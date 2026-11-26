@@ -1,0 +1,39 @@
+CBS / cbs@izmir.bel.tr — kapalı veri ve veribankası tarama
+Tarih: 2026-11-26 Europe/Istanbul
+Yöntem: yalnızca public keşif; login aşılmadı; VPN/kurum içi IP denenmedi (timeout/DNS).
+
+SONUÇ: İl geneli halihazır CAD / asfalt kenar arşivi public indirme olarak YOK.
+Veri CBSVT (kurum içi veri tabanı) + yetkilendirme ile sunuluyor; mail ile talep gerekir.
+
+AÇIK / YARI AÇIK
+- https://cbs.izmir.bel.tr/cbs_portal/ — tanıtım portalı
+- https://kentrehberi.izmir.bel.tr/ — public görüntüleme + sınırlı ArcGIS query/export
+- https://acikveri.bizizmir.com/ — açık veri; halihazır/DWG/NCZ/asfalt kenar = 0 paket
+- https://openfiles.izmir.bel.tr/ — açık dosya alanı (tablosal/CSV ağırlıklı)
+
+KAPALI / KURUM İÇİ (adrese-bağlı CBS ailesi)
+- CBSVT — Coğrafi Bilgi Sistemi Veri Tabanı Sunucusu (yönergede tanımlı; internetten indirme yok)
+- İntranet 2B Kent Rehberi — Belnet/intranet; dış DNS yok (belnet/intranet.izmir.bel.tr çözülmüyor)
+- Akıllı Halihazır Haritalar — CBS portal Projeler listesinde; public CAD arşiv linki yok
+- Bentley/NetCAD kurumsal — portalda proje adı; public download yok
+- İBBCBS Web API Servisleri — kurumsal API ailesi; halihazır CAD export public değil
+- http://10.1.10.215/mapproxy/... — kurum içi mapproxy (dışarıdan timeout; VPN gerekir)
+- eislem.izmir.bel.tr — e-işlem, oturum/login
+
+PUBLIC PATH DENEMELERİ (404)
+cbs.izmir.bel.tr/{veribankasi,veri,halihazir,download,indir,netcad,netgis,keos,login}
+
+YÖNERGE DAYANAĞI
+https://www.izmir.bel.tr/YuklenenDosyalar/Dokumanlar/3_20072020_021030_cografi-bilgi-sistemleri-sube-mudurlugu-calisma-usul-ve-esaslari-hakkinda-yonerge.pdf.pdf
+- Halihazır haritalar CBSVT’de depolanır
+- Kurum içi/dışı sunum yetkilendirme + protokol ile
+- Dış kurum talepleri web servisi veya uygun görülen kanalla
+
+İNDİRİLEBİLİR DEĞİL (bu taramadan)
+- İl geneli 1/1000 halihazır DWG/NCZ
+- cad_asfalt_kenarlari_cizgi şehir geneli
+- CBSVT dump / veribankası FTP
+
+YAPILACAK
+1) cbs@izmir.bel.tr resmi yazı/mail (önceki taslak)
+2) Alternatif public: Melés 6.rar + eldedeki 82 pafta NCZ birleştirme
