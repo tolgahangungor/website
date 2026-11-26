@@ -1,0 +1,32 @@
+url,final,status,len,ctype,title,auth_or_closed,hints,interesting_links,server
+https://cbs.izmir.bel.tr/,https://cbs.izmir.bel.tr/,200,1013,text/html,Ä°zmir BÃ¼yÃ¼kÅehir Belediyesi - CoÄrafi Bilgi Sistemleri Åube MÃ¼dÃ¼rlÃ¼ÄÃ¼,False,,['cbs_portal/'],
+https://cbs.izmir.bel.tr/cbs_portal/,https://cbs.izmir.bel.tr/cbs_portal/,200,8780,text/html; charset=utf-8,İzmir Büyükşehir Belediyesi - Coğrafi Bilgi Sistemleri,False,,[],
+https://cbs.izmir.bel.tr/cbs_portal/?1,https://cbs.izmir.bel.tr/cbs_portal/?1,200,8780,text/html; charset=utf-8,İzmir Büyükşehir Belediyesi - Coğrafi Bilgi Sistemleri,False,,[],
+https://cbs.izmir.bel.tr/cbs_portal/Projeler,https://cbs.izmir.bel.tr/cbs_portal/Projeler,200,15461,text/html; charset=utf-8,İzmir Büyükşehir Belediyesi - Coğrafi Bilgi Sistemleri,False,,[],
+https://cbs.izmir.bel.tr/ArcGIS/rest/services,https://www.google.com/?gws_rd=ssl,200,229111,text/html; charset=UTF-8,,False,,[],gws
+https://cbs.izmir.bel.tr/ArcGIS/rest/services?f=pjson,https://www.google.com/?f=pjson&gws_rd=ssl,200,232190,text/html; charset=UTF-8,,False,,[],gws
+https://cbs.izmir.bel.tr/arcgis/rest/services?f=pjson,https://www.google.com/?f=pjson&gws_rd=ssl,200,232190,text/html; charset=UTF-8,,False,,[],gws
+http://cbs.izmir.bel.tr/ArcGIS/rest/services?f=pjson,https://www.google.com/?f=pjson&gws_rd=ssl,200,232189,text/html; charset=UTF-8,,False,,[],gws
+https://kentrehberi.izmir.bel.tr/,https://kentrehberi.izmir.bel.tr/,200,1090,text/html,Ä°zmir BÃ¼yÃ¼kÅehir Belediyesi - CoÄrafi Bilgi Sistemleri Åube MÃ¼dÃ¼rlÃ¼ÄÃ¼,False,,['cbs_portal/'],
+https://kentrehberi.izmir.bel.tr/api/map/services?f=json,https://kentrehberi.izmir.bel.tr/api/map/services?f=json,200,8907,application/json; charset=utf-8,,False,,[],
+https://kentrehberi.izmir.bel.tr/arcgis/rest/services?f=pjson,https://cbs.izmir.bel.tr?f=pjson,200,1013,text/html,Ä°zmir BÃ¼yÃ¼kÅehir Belediyesi - CoÄrafi Bilgi Sistemleri Åube MÃ¼dÃ¼rlÃ¼ÄÃ¼,False,,['cbs_portal/'],
+https://belnet.izmir.bel.tr/,,ERR,0,,,True,ConnectionError,[],
+https://intranet.izmir.bel.tr/,,ERR,0,,,True,ConnectionError,[],
+https://portal.izmir.bel.tr/,,ERR,0,,,True,ConnectionError,[],
+https://eislem.izmir.bel.tr/,https://eislem.izmir.bel.tr/,200,33271,text/html; charset=utf-8,&#x130;zmir B&#xFC;y&#xFC;k&#x15F;ehir Belediyesi - E-&#x130;&#x15F;lem Merkezi,True,e-devlet,[],Kestrel
+https://acikveri.bizizmir.com/,https://acikveri.bizizmir.com/,200,52132,text/html; charset=utf-8,Hoşgeldiniz - İzmir Büyükşehir Belediyesi Açık Veri Portalı,False,,[],nginx
+https://openapi.izmir.bel.tr/,https://openapi.izmir.bel.tr/,404,48,application/json; charset=utf-8,,False,,[],
+https://openfiles.izmir.bel.tr/,https://openfiles.izmir.bel.tr/,200,0,text/html,,False,,[],nginx
+https://cbs.izmir.bel.tr/netcad,https://cbs.izmir.bel.tr/netcad,404,1245,text/html,404 - File or directory not found.,False,,[],
+https://cbs.izmir.bel.tr/netgis,https://cbs.izmir.bel.tr/netgis,404,1245,text/html,404 - File or directory not found.,False,,[],
+https://cbs.izmir.bel.tr/keos,https://cbs.izmir.bel.tr/keos,404,1245,text/html,404 - File or directory not found.,False,,[],
+https://cbs.izmir.bel.tr/imar,https://cbs.izmir.bel.tr/imar,404,1245,text/html,404 - File or directory not found.,False,,[],
+https://cbs.izmir.bel.tr/halihazir,https://cbs.izmir.bel.tr/halihazir,404,1245,text/html,404 - File or directory not found.,False,,[],
+https://cbs.izmir.bel.tr/download,https://cbs.izmir.bel.tr/download,404,1245,text/html,404 - File or directory not found.,False,,[],
+https://cbs.izmir.bel.tr/indir,https://cbs.izmir.bel.tr/indir,404,1245,text/html,404 - File or directory not found.,False,,[],
+https://cbs.izmir.bel.tr/veribankasi,https://cbs.izmir.bel.tr/veribankasi,404,1245,text/html,404 - File or directory not found.,False,,[],
+https://cbs.izmir.bel.tr/veri,https://cbs.izmir.bel.tr/veri,404,1245,text/html,404 - File or directory not found.,False,,[],
+https://cbs.izmir.bel.tr/login,https://cbs.izmir.bel.tr/login,404,1245,text/html,404 - File or directory not found.,False,,[],
+https://cbs.izmir.bel.tr/giris,https://cbs.izmir.bel.tr/giris,404,1245,text/html,404 - File or directory not found.,False,,[],
+http://10.1.10.215/mapproxy/service,,ERR,0,,,True,ReadTimeout,[],
+http://10.1.10.215/,,ERR,0,,,True,ReadTimeout,[],
